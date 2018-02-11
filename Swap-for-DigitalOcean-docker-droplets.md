@@ -1,6 +1,6 @@
 Docker droplets at DigitalOcean are coming without a swap file by default.
 
-`
+```
 fallocate -l 1G /swapfile
 chmod 600 /swapfile
 mkswap /swapfile
@@ -13,4 +13,4 @@ sysctl vm.vfs_cache_pressure=50
 echo vm.vfs_cache_pressure=50 >> /etc/sysctl.conf
 
 free -m
-`
+```
