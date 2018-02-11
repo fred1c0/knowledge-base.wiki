@@ -11,6 +11,10 @@ echo vm.swappiness=10 >> /etc/sysctl.conf
 
 sysctl vm.vfs_cache_pressure=50
 echo vm.vfs_cache_pressure=50 >> /etc/sysctl.conf
+```
 
+Verify with...
+
+```
 free -m
 ```
